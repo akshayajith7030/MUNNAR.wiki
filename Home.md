@@ -1,0 +1,4 @@
+# MUNNAR
+[Munnar](https://en.wikipedia.org/wiki/Munnar) is a well-known tourist destination in Kerala because to its vast tea plantations, picturesque towns, meandering alleys, and unusual vegetation. It is without a doubt Kerala's most popular tourist attraction. Munnar is one of South India's top hill resorts and the country's major tea-growing region. This charming town is situated at an elevation of 6000 feet in Kerala's Western Ghats. Previously known as the High Range of![](http://akshayajith.ezyro.com/munn
+![Munnar_hill_station_](https://github.com/akshayajith7030/MUNNAR/assets/152239790/fccff703-865b-4d15-8655-8566231a87be)
+ar/) Travancore, Munnar served as the British colonial government's summer retreat.
